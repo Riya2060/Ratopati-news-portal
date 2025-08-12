@@ -1,0 +1,25 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore environment/config files with credentials
+config/config.php
+.env
+
+# Ignore upload folders (user uploaded content)
+uploads/
+
+# Ignore IDE/project files
+.vscode/
+.idea/
+
+# Ignore OS backup files
+*.log
+*.bak
+*.tmp
+
+# Ignore vendor (if using Composer)
+vendor/
+
+# Ignore node_modules (if using Node for frontend)
+node_modules/
